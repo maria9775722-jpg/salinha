@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Espaço das Emoções</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f8eaff, #eee0ff);
+    color: #49345e;
+}
+
+header {
+    background: linear-gradient(120deg, #9b70c8, #d69acb);
+    color: white;
+    text-align: center;
+    padding: 40px 15px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+nav {
+    background: #704b94;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+section {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 25px;
+}
+
+h2 {
+    text-align: center;
+    color: #8153a5;
+}
+
+.intro {
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 4px 12px #c9add8;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.emoji {
+    font-size: 42px;
+}
+
+.card h3 {
+    color: #8858a9;
+}
+
+.painel {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+}
+
+.emocao {
+    padding: 12px;
+    margin: 8px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.emocao:hover {
+    opacity: 0.8;
+}
+
+#mensagem {
+    font-size: 20px;
+    color: #8153a5;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.frase {
+    background: #e7d2f5;
+    text-align: center;
+    padding: 35px;
+    border-radius: 20px;
+    font-size: 23px;
+    font-style: italic;
+}
+
+footer {
+    background: #704b94;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌸 Espaço das Emoções 🌸</h1>
+    <p>Cuidar, Sentir e Florescer</p>
+    <p>Um ambiente de acolhimento, aprendizagem e bem-estar.</p>
+</header>
+
+<nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#ambientes">Ambientes</a>
+    <a href="#emocoes">Emoções</a>
+    <a href="#bemestar">Bem-estar</a>
+</nav>
+
+<section id="sobre">
+    <h2>💜 Nosso Espaço</h2>
+    <p class="intro">
+        O Espaço das Emoções foi planejado para proporcionar
+        tranquilidade, acolhimento, criatividade e aprendizagem.
+        Um lugar onde cada pessoa pode expressar seus sentimentos,
+        desenvolver habilidades e encontrar momentos de paz.
+    </p>
+</section>
+
+<section id="ambientes">
+    <h2>🏡 Organização dos Ambientes</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <div class="emoji">📚</div>
+            <h3>Materiais Pedagógicos</h3>
+            <p>Livros, jogos educativos, materiais inclusivos,
+            atividades e recursos de aprendizagem.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🛋️</div>
+            <h3>Espaço de Relaxamento</h3>
+            <p>Pufes, almofadas, tapetes e cadeiras
+            confortáveis para momentos de descanso.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">📺</div>
+            <h3>Espaço Multimídia</h3>
+            <p>Televisão, vídeos educativos, imagens da natureza
+            e mensagens positivas.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🎵</div>
+            <h3>Música Relaxante</h3>
+            <p>Sons da natureza e músicas instrumentais
+            em volume agradável.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">💡</div>
+            <h3>Iluminação Suave</h3>
+            <p>Luminárias, luz indireta e iluminação
+            confortável para os olhos.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🌿</div>
+            <h3>Aromatização</h3>
+            <p>Ambiente agradável, ventilado e com opções
+            sem fragrância para pessoas sensíveis.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🪷</div>
+            <h3>Mandalas</h3>
+            <p>Desenhos, cores e atividades artísticas
+            para estimular a criatividade.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🌻</div>
+            <h3>Natureza e Acolhimento</h3>
+            <p>Plantas, decoração delicada e mensagens
+            de carinho e incentivo.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="emocoes">
+    <h2>🌈 Termômetro das Emoções</h2>
+
+    <div class="painel">
+        <p>Como você está se sentindo hoje?</p>
+
+        <button class="emocao" style="background:#a8e6a1"
+        onclick="mostrar('Que bom! Continue cultivando sua alegria! 💚')">
+        😊 Feliz
+        </button>
+
+        <button class="emocao" style="background:#fff0a6"
+        onclick="mostrar('Tudo bem! Respeite seu tempo e suas emoções. 💛')">
+        😌 Tranquilo
+        </button>
+
+        <button class="emocao" style="background:#b8d9ff"
+        onclick="mostrar('Respire com calma. Você não precisa resolver tudo agora. 💙')">
+        😢 Triste
+        </button>
+
+        <button class="emocao" style="background:#ffc5b8"
+        onclick="mostrar('Faça uma pausa e procure um lugar tranquilo. ❤️')">
+        😟 Ansioso
+        </button>
+
+        <button class="emocao" style="background:#d9b8ff"
+        onclick="mostrar('Está tudo bem precisar de um momento para você. 💜')">
+        😴 Cansado
+        </button>
+
+        <div id="mensagem">
+            Escolha uma emoção para receber uma mensagem.
+        </div>
+    </div>
+</section>
+
+<section id="bemestar">
+    <h2>🌷 Momentos de Bem-Estar</h2>
+
+    <div class="frase">
+        "Respire, relaxe, acredite em você.
+        Cada dia é uma nova oportunidade de florescer!"
+    </div>
+</section>
+
+<footer>
+    <p>🌸 Espaço das Emoções 🌸</p>
+    <p>Cuidar, Sentir e Florescer.</p>
+    <p>Desenvolvido por Maria Fernanda</p>
+</footer>
+
+<script>
+function mostrar(texto) {
+    document.getElementById("mensagem").innerText = texto;
+}
+</script>
+
+</body>
+</html>
